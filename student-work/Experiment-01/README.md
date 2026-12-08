@@ -30,9 +30,5 @@ Register Number:
 
 7\. Pull Request
 
-8\. Merge
 
-\## Result
-
-Git operations were successfully performed.
 
